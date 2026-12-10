@@ -1,0 +1,18 @@
+body { margin: 0; background: #ddd; color: #111; font: 11pt/1.5 system-ui, sans-serif; }
+nav { display: flex; gap: 1rem; justify-content: center; padding: .8rem; }
+nav a[aria-current] { font-weight: bold; }
+main { box-sizing: border-box; max-width: 210mm; min-height: 297mm; margin: 0 auto 2rem; padding: 18mm; background: #fff; }
+h1, h2, h3 { line-height: 1.25; break-after: avoid; }
+h2 { margin-top: 1.5em; font-size: 13pt; color: #1b5e20; }
+blockquote { margin: 0; padding: .1rem .8rem; border-left: 4px solid #4caf50; background: #f1f8f1; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #999; padding: .2rem .5rem; text-align: left; }
+tr, ul, blockquote, svg { break-inside: avoid; }
+hr { border: 0; border-top: 1px solid #ccc; }
+@page { size: A4; margin: 15mm; }
+@media print {
+  body { background: #fff; }
+  nav { display: none; }
+  main { max-width: none; min-height: 0; margin: 0; padding: 0; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
